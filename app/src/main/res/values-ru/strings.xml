@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">MotionCues</string>
+    <string name="stage0_title">MotionCues</string>
+    <string name="stage0_body">Этап 0: приложение установлено и работает.</string>
+</resources>
