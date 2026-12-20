@@ -36,7 +36,7 @@ import kotlin.math.sqrt
  *
  * Look: an endless lattice of small two-tone dots, visible only in bands along the screen edges and
  * fading toward the centre. Motion: [CueField] — the vehicle's acceleration slides the field, a steady
- * road leaves it still and dimmed. Since 1.0 (Kantemir: «как на iPhone»): moving dots leave a faint
+ * road leaves it still and dimmed. Since 1.0: moving dots leave a faint
  * short trail, and the field reaches deeper from the edges on the axis it moves along.
  *
  * Two more looks with the same motion ([OverlayStyle]) — dashed lane marking sliding along the edges,

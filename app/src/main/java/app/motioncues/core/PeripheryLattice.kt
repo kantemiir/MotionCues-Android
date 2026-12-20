@@ -11,7 +11,7 @@ import kotlin.math.min
  * middle of the screen stays clear. Allocation-free.
  *
  * The side bands (left, right) and the top and bottom bands can have different depths: since 1.0 the
- * field reaches deeper on the axis it moves along (Kantemir: «если влево идут — уходил чуть глубже»).
+ * field reaches deeper on the axis it moves along (a sideways slide reaches slightly deeper).
  *
  * The lattice has rows [spacingPx] apart, odd rows shifted right by half a spacing, columns
  * [spacingPx] apart. It repeats after an x offset of one spacing and a y offset of two spacings.

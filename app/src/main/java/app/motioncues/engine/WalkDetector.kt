@@ -11,8 +11,8 @@ import android.os.SystemClock
 
 /**
  * Ends an auto-started trip as soon as the user walks away. Google's «left the vehicle» event comes
- * minutes late or not at all (Kantemir, 2026-11-21: «после того как выйду она очень долго не
- * отключается»); the step detector reports steps within about two seconds (Android docs). 12
+ * minutes late or not at all (after leaving the vehicle the dot field can stay on for a long
+ * time); the step detector reports steps within about two seconds (Android docs). 12
  * steps within 15 seconds count as walking — a few steps inside a bus do not. Also catches a false
  * start while walking. Needs ACTIVITY_RECOGNITION, which auto start asks for anyway.
  */

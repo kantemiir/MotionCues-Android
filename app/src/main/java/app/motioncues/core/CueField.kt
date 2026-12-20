@@ -10,7 +10,7 @@ import kotlin.math.max
  *
  * No yaw-rate flow since v0.5.3: in both rides of 2026-11-17/18 (phone in the hand, bus) the
  * phone turning in the hand gave most of the yaw, and the yaw flow made up most of the dots'
- * motion while the vehicle did nothing — Kantemir felt worse with it. Both axes now respond the
+ * motion while the vehicle did nothing — riders felt worse with it. Both axes now respond the
  * same way, to acceleration only.
  *
  * Screen axes: x to the right, y down. Directions, as if the dots were outside the vehicle:

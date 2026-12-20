@@ -15,7 +15,7 @@ import java.util.concurrent.Executors
 
 /**
  * Plain-text event log in the app's files: starts, stops, errors and the reasons the
- * system gave for closing the app. Kantemir exports it from the «Записи» screen.
+ * system gave for closing the app. The user exports it from the «Записи» screen.
  */
 object AppLog {
     private const val MAX_BYTES = 2L * 1024 * 1024

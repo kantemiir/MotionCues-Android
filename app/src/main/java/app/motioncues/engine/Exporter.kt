@@ -24,7 +24,7 @@ import java.util.Date
 import java.util.Locale
 
 /**
- * Prepares files Kantemir can send to the chat: a recording as small CSV files (sensors at
+ * Prepares files the user can send to the chat: a recording as small CSV files (sensors at
  * 25 Hz with the app's processing, GPS, marks, info) and the event log with diagnostics.
  * Shares them via the system sheet or saves them to Downloads/MotionCues.
  */
@@ -35,7 +35,7 @@ object Exporter {
     suspend fun shareRecording(context: Context, info: RecordingInfo): String = guarded("выгрузить запись") {
         val files = withContext(Dispatchers.IO) { prepareRecording(context, info) }
         share(context, files, "Запись ${info.name}")
-        "Файлы готовы (${sizeText(files)}). Выберите Telegram или чат и отправьте их Claude."
+        "Файлы готовы (${sizeText(files)}). Выберите приложение, чтобы отправить их."
     }
 
     suspend fun saveRecordingToDownloads(context: Context, info: RecordingInfo): String = guarded("сохранить запись") {
@@ -48,7 +48,7 @@ object Exporter {
     suspend fun shareLog(context: Context): String = guarded("выгрузить журнал") {
         val files = withContext(Dispatchers.IO) { prepareLog(context) }
         share(context, files, "Журнал MotionCues")
-        "Журнал готов. Выберите Telegram или чат и отправьте файлы Claude."
+        "Журнал готов. Выберите приложение, чтобы отправить файлы."
     }
 
     suspend fun saveLogToDownloads(context: Context): String = guarded("сохранить журнал") {

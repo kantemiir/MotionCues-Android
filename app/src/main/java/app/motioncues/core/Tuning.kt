@@ -3,7 +3,7 @@ package app.motioncues.core
 /**
  * Filter and motion parameters, adjustable on the debug screen (for development only).
  *
- * v3 defaults (Apple-style field, see CLAUDE.md «Как устроены точки»):
+ * v3 defaults (Apple-style field):
  * - low-pass 2 Hz, high-pass 0.02 Hz: the upper end of the spec's 1–2 Hz for less lag, and
  *   sustained braking kept for ~8 s (close to the 0.08–2 Hz band of the open-source MotionClue);
  * - field damping 1.2 /s: the dot field slides while a manoeuvre lasts and settles within ~1 s
