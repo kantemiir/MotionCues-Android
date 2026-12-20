@@ -6,9 +6,9 @@ MotionCues puts moving dots along the edges of your screen while you read, watch
 
 Free and ad-free. No account or internet permission. [MIT license](LICENSE).
 
-| Getting started | Turning | Night reading | Horizon |
-|---|---|---|---|
-| ![Passenger tips](docs/screenshots/welcome.png) | ![Dots during a turn](docs/screenshots/turn.png) | ![Dots on a dark page](docs/screenshots/night.png) | ![Horizon markers](docs/screenshots/horizon.png) |
+| Main screen | Getting started | Turning | Night reading | Horizon |
+|---|---|---|---|---|
+| ![Main screen](docs/screenshots/home.png) | ![Passenger tips](docs/screenshots/welcome.png) | ![Dots during a turn](docs/screenshots/turn.png) | ![Dots on a dark page](docs/screenshots/night.png) | ![Horizon markers](docs/screenshots/horizon.png) |
 
 Rendered with the Android UI tests in Russian using sample text and simulated motion. The app also supports English.
 
