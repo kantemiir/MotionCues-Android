@@ -8,3 +8,15 @@ local.properties
 captures/
 *.keystore
 *.jks
+
+# Private workspace material and signing files
+/CLAUDE.md
+/installer/
+/tools/phone*.ps1
+keystore.properties
+*.p12
+*.pem
+*.apk
+*.aab
+*.csv
+.env

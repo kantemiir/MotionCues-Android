@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nav_back">Назад</string>
+    <string name="nav_next">Дальше</string>
+
+    <string name="home_status_on">ВКЛЮЧЕНО</string>
+    <string name="home_status_off">ВЫКЛЮЧЕНО</string>
+    <string name="home_gauge_desc">Индикатор силы, которая тянет тело</string>
+    <string name="home_gauge_half">0,5 g</string>
+    <string name="home_gauge_quarter">0,25 g</string>
+    <string name="home_maneuver_off">ТОЧКИ ВЫКЛЮЧЕНЫ</string>
+    <string name="home_maneuver_brake">ТОРМОЖЕНИЕ</string>
+    <string name="home_maneuver_accel">РАЗГОН</string>
+    <string name="home_maneuver_left">ПОВОРОТ ВЛЕВО</string>
+    <string name="home_maneuver_right">ПОВОРОТ ВПРАВО</string>
+    <string name="home_maneuver_steady">РОВНО</string>
+    <string name="home_stat_forward">М/С² ВПЕРЁД</string>
+    <string name="home_stat_turn">ПОВОРОТ °/С</string>
+    <string name="home_stat_strength">СИЛА</string>
+
+    <string name="home_btn_start">ВКЛЮЧИТЬ ТОЧКИ</string>
+    <string name="home_btn_stop">ВЫКЛЮЧИТЬ</string>
+    <string name="home_btn_grant">ДАТЬ РАЗРЕШЕНИЕ</string>
+    <string name="home_suppressed_hint">Вы выключили точки — до конца этой поездки они сами не включатся</string>
+
+    <string name="home_trip">ПОЕЗДКА</string>
+    <string name="home_trip_auto">ПОЕЗДКА · АВТО</string>
+    <string name="home_trip_duration">Время в пути</string>
+    <string name="home_trip_min_long">%1$d мин</string>
+    <string name="home_trip_shaky">Тряска</string>
+    <string name="home_breathing_start">Дыхание</string>
+    <string name="home_breathing_stop">Стоп дыхание</string>
+    <string name="home_audio_task">Игра с буквами</string>
+
+    <string name="home_section_strength">СИЛА ПОДСКАЗОК</string>
+    <string name="home_strength_quiet">Тихо</string>
+    <string name="home_strength_normal">Норма</string>
+    <string name="home_strength_strong">Сильно</string>
+    <string name="home_strength_custom">Своя</string>
+    <string name="home_custom_gain">Сила движения</string>
+    <string name="home_custom_size">Размер точек</string>
+    <string name="home_custom_opacity">Яркость</string>
+    <string name="home_custom_depth">Глубина</string>
+    <string name="home_custom_trail">Шлейф</string>
+    <string name="home_value_dp">%1$.1f dp</string>
+    <string name="home_value_percent">%1$d%%</string>
+    <string name="home_value_times">%1$.1f×</string>
+    <string name="home_value_gain">%1$d</string>
+
+    <string name="home_section_look">ВИД</string>
+    <string name="home_look_dots">Точки</string>
+    <string name="home_look_horizon">Горизонт</string>
+    <string name="home_look_marking">Разметка</string>
+    <string name="home_preview_desc">Показать пример</string>
+
+    <string name="home_auto_title">Автозапуск в машине</string>
+    <string name="home_auto_off">Выключен: включайте точки сами</string>
+    <string name="home_auto_need_permission">Нужно разрешение «Физическая активность»</string>
+    <string name="home_auto_failed">Не работает: сервисы Google недоступны. Включайте точки сами</string>
+    <string name="home_auto_on">Точки включатся сами через минуту-две езды и выключатся, когда выйдете</string>
+    <string name="home_auto_starting">Включаю распознавание поездки…</string>
+
+    <string name="home_tile_helpers">Помощники</string>
+    <string name="home_tile_lab">Лаборатория</string>
+    <string name="home_tile_permissions">Разрешения</string>
+    <string name="home_tile_about">О приложении</string>
+    <string name="home_tile_recordings">Записи</string>
+    <string name="home_tile_debug">Отладка</string>
+
+    <string name="home_rec_title">ЗАПИСАТЬ ПОЕЗДКУ</string>
+    <string name="home_rec_unavailable">Недоступно, пока идёт воспроизведение</string>
+    <string name="home_rec_hint">Датчики и GPS — чтобы подобрать фильтры</string>
+    <string name="home_rec_live">ЗАПИСЬ</string>
+    <string name="home_rec_status">GPS: %1$s · МЕТОК: %2$d</string>
+    <string name="home_rec_gps_fixes">%1$d ТОЧЕК</string>
+    <string name="home_rec_gps_wait">ЖДЁМ СИГНАЛ</string>
+    <string name="home_rec_mark_sick">МУТИТ</string>
+    <string name="home_rec_mark_odd">СТРАННО</string>
+    <string name="home_rec_stop">СТОП</string>
+
+    <string name="onb_what_title">Для пассажиров</string>
+    <string name="onb_what_body">При торможении точки идут вверх, при разгоне вниз, в повороте смещаются наружу. Это может уменьшить укачивание. Сядьте лицом вперёд и держите дорогу в поле зрения.</string>
+    <string name="onb_what_works">Не используйте за рулём. Если стало хуже, отложите телефон и выключите подсказки.</string>
+    <string name="onb_what_private">Всё считается на телефоне. Ничего никуда не отправляется.</string>
+
+    <string name="onb_perm_title">Несколько разрешений</string>
+    <string name="onb_perm_body">Точки рисуются поверх других приложений, поэтому Android сначала спрашивает вас.</string>
+    <string name="onb_perm_overlay">Поверх других приложений</string>
+    <string name="onb_perm_overlay_why">Обязательно: без него точки не показать</string>
+    <string name="onb_perm_notif">Уведомления</string>
+    <string name="onb_perm_notif_why">Уведомление с кнопкой «Выключить», пока точки работают</string>
+    <string name="onb_perm_activity">Физическая активность</string>
+    <string name="onb_perm_activity_why">По желанию: точки сами включатся в машине</string>
+    <string name="onb_perm_allow">РАЗРЕШИТЬ</string>
+
+    <string name="onb_notice_title">Одно системное уведомление</string>
+    <string name="onb_notice_body">Пока точки включены, сам Android показывает уведомление «MotionCues отображается поверх других приложений». Приложение не может его скрыть, а вы можете.</string>
+    <string name="onb_notice_how">Нажмите на это уведомление и удерживайте, затем выберите «Отключить уведомления». Точки продолжат работать.</string>
+    <string name="onb_notice_medical">MotionCues — не медицинское изделие. Если симптомы сильные, обратитесь к врачу.</string>
+    <string name="onb_notice_done">Готово</string>
+</resources>

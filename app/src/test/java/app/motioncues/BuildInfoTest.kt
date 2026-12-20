@@ -5,7 +5,7 @@ import org.junit.Test
 
 class BuildInfoTest {
     @Test
-    fun versionLabelMentionsStage() {
-        assertTrue(BuildInfo.VERSION_LABEL.contains("stage 0"))
+    fun versionLabelShowsVersion() {
+        assertTrue(BuildInfo.VERSION_LABEL.startsWith("v1."))
     }
 }

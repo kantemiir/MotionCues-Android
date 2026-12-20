@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_screen_title">Permissions</string>
+    <string name="perm_intro">Only the overlay is required. The other permissions enable optional features.</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_why">Shows cues over most apps. Some protected screens hide overlays.</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_why">A notification with a Stop button while the dots are running</string>
+    <string name="perm_battery_title">Unrestricted battery</string>
+    <string name="perm_battery_why">Try this if Android stops the cues during a ride. It may increase battery use.</string>
+    <string name="perm_autostart_title">Autostart (HyperOS)</string>
+    <string name="perm_autostart_why">So the tile and the service keep working after a reboot and in the background</string>
+    <string name="perm_popups_title">Pop-ups in background (HyperOS)</string>
+    <string name="perm_popups_why">So the dots appear while the app is minimised</string>
+    <string name="perm_location_title">Location</string>
+    <string name="perm_location_why">Precise location for GPS speed in the optional Lab flow. No route is saved in release builds.</string>
+    <string name="perm_activity_title">Physical activity</string>
+    <string name="perm_activity_why">So the dots switch on by themselves when you ride in a car and off when you get out</string>
+    <string name="perm_status_marked">Marked by you</string>
+    <string name="perm_status_granted">Granted</string>
+    <string name="perm_status_required">Required for the dots</string>
+    <string name="perm_status_manual">Optional · check manually</string>
+    <string name="perm_status_needed">Optional</string>
+    <string name="perm_open">Open</string>
+    <string name="perm_done_manual">I turned it on</string>
+    <string name="perm_reset_mark">Clear the mark</string>
+    <string name="perm_tile_title">Quick Settings tile</string>
+    <string name="perm_tile_body">Pull down the shade, tap the pencil and drag the Dots tile to the top. After that the dots switch on with one tap.</string>
+    <string name="perm_btn_done">Done</string>
+    <string name="perm_btn_overlay_first">First: display over other apps</string>
+    <string name="perm_footnote">Manual cues work without GPS or activity recognition.</string>
+    <string name="task_title">Audio task</string>
+    <string name="task_no_voice">This phone has no speech voice for the current language. Settings → Accessibility → Text-to-speech output</string>
+    <string name="task_done">Done</string>
+    <string name="task_close">Close</string>
+    <string name="task_stop">Stop</string>
+    <string name="task_counts">correct %1$d · missed %2$d · extra %3$d</string>
+    <string name="task_instructions">Listen to the letters in your headphones. Tap anywhere on the screen when a letter repeats the previous one. You do not need to look at the screen: look out of the window.</string>
+</resources>

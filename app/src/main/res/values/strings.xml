@@ -1,5 +1,30 @@
 <resources>
-    <string name="app_name">MotionCues</string>
-    <string name="stage0_title">MotionCues</string>
-    <string name="stage0_body">Stage 0: the app is installed and running.</string>
+    <string name="app_name" translatable="false">MotionCues</string>
+    <string name="tile_label">Motion cues</string>
+
+    <!-- Notifications -->
+    <string name="channel_dots">Cues on screen</string>
+    <string name="channel_dots_desc">Shown while the cues are on</string>
+    <string name="channel_trip">Ride</string>
+    <string name="channel_trip_desc">«Looks like you are in a car» and the 100 Hz tone offer</string>
+    <string name="notif_on_title">Motion cues are on</string>
+    <string name="notif_on_text">They show braking, speeding up and turns</string>
+    <string name="notif_turn_off">Turn off</string>
+    <string name="notif_open">Open</string>
+    <string name="notif_recording">Recording the ride</string>
+    <string name="offer_start_title">Looks like you are in a car</string>
+    <string name="offer_start_text">Tap to turn the cues on</string>
+    <string name="tone_offer_title">100 Hz tone before the ride</string>
+    <string name="tone_offer_text">Check headphones and lower media volume first.</string>
+    <string name="tone_offer_long">Check the audio output and lower the volume before playing. Bluetooth may use the car stereo. Tap again to stop the 60-second tone.</string>
+    <string name="tone_offer_play">Play</string>
+    <string name="tone_need_headphones">Check the headphone connection and audio output.</string>
+
+    <!-- Messages on the overlay -->
+    <string name="msg_lift">Raise the phone to eye level</string>
+    <string name="msg_pause">Look at the road · %1$d</string>
+    <string name="msg_fresh_air">Open a window or turn on the air</string>
+    <string name="sensors_missing">Motion cues need an accelerometer and gyroscope or system motion sensors.</string>
+    <string name="tone_playing">100 Hz tone playing</string>
+    <string name="tone_stop">Stop tone</string>
 </resources>

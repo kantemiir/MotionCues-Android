@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Navigation / shared -->
+    <string name="nav_back">Back</string>
+    <string name="nav_next">Next</string>
+
+    <!-- Home -->
+    <string name="home_title" translatable="false">MOTIONCUES</string>
+    <string name="home_status_on">ON</string>
+    <string name="home_status_off">OFF</string>
+    <string name="home_gauge_desc">Gauge of the force that pulls your body</string>
+    <string name="home_gauge_half">0.5 g</string>
+    <string name="home_gauge_quarter">0.25 g</string>
+    <string name="home_maneuver_off">CUES OFF</string>
+    <string name="home_maneuver_brake">BRAKING</string>
+    <string name="home_maneuver_accel">SPEEDING UP</string>
+    <string name="home_maneuver_left">TURNING LEFT</string>
+    <string name="home_maneuver_right">TURNING RIGHT</string>
+    <string name="home_maneuver_steady">STEADY</string>
+    <string name="home_stat_forward">M/S² FORWARD</string>
+    <string name="home_stat_turn">TURN °/S</string>
+    <string name="home_stat_strength">STRENGTH</string>
+
+    <string name="home_btn_start">TURN CUES ON</string>
+    <string name="home_btn_stop">TURN OFF</string>
+    <string name="home_btn_grant">GRANT PERMISSION</string>
+    <string name="home_suppressed_hint">You turned the cues off. They will not start by themselves until this ride ends</string>
+
+    <string name="home_trip">RIDE</string>
+    <string name="home_trip_auto">RIDE · AUTO</string>
+    <string name="home_trip_duration">Duration</string>
+    <string name="home_trip_min_long">%1$d min</string>
+    <string name="home_trip_shaky">Shakiness</string>
+    <string name="home_breathing_start">Breathing</string>
+    <string name="home_breathing_stop">Stop breathing</string>
+    <string name="home_audio_task">Letter game</string>
+
+    <string name="home_section_strength">CUE STRENGTH</string>
+    <string name="home_strength_quiet">Quiet</string>
+    <string name="home_strength_normal">Normal</string>
+    <string name="home_strength_strong">Strong</string>
+    <string name="home_strength_custom">Custom</string>
+    <string name="home_custom_gain">Motion strength</string>
+    <string name="home_custom_size">Dot size</string>
+    <string name="home_custom_opacity">Brightness</string>
+    <string name="home_custom_depth">Depth</string>
+    <string name="home_custom_trail">Trail</string>
+    <string name="home_value_dp">%1$.1f dp</string>
+    <string name="home_value_percent">%1$d%%</string>
+    <string name="home_value_times">%1$.1f×</string>
+    <string name="home_value_gain">%1$d</string>
+
+    <string name="home_section_look">LOOK</string>
+    <string name="home_look_dots">Dots</string>
+    <string name="home_look_horizon">Horizon</string>
+    <string name="home_look_marking">Marking</string>
+    <string name="home_preview_desc">Play preview</string>
+
+    <string name="home_auto_title">Auto start in a car</string>
+    <string name="home_auto_off">Off: turn the cues on yourself</string>
+    <string name="home_auto_need_permission">Needs the «Physical activity» permission</string>
+    <string name="home_auto_failed">Not working: Google services are unavailable. Turn the cues on yourself</string>
+    <string name="home_auto_on">Cues start by themselves a minute or two into a drive and stop when you get out</string>
+    <string name="home_auto_starting">Starting ride detection…</string>
+
+    <string name="home_tile_helpers">Helpers</string>
+    <string name="home_tile_lab">Lab</string>
+    <string name="home_tile_permissions">Permissions</string>
+    <string name="home_tile_about">About</string>
+    <string name="home_tile_recordings">Recordings</string>
+    <string name="home_tile_debug">Debug</string>
+
+    <!-- Debug-only recording block -->
+    <string name="home_rec_title">RECORD A RIDE</string>
+    <string name="home_rec_unavailable">Unavailable while a playback is running</string>
+    <string name="home_rec_hint">Sensors and GPS, to tune the filters</string>
+    <string name="home_rec_live">RECORDING</string>
+    <string name="home_rec_status">GPS: %1$s · MARKS: %2$d</string>
+    <string name="home_rec_gps_fixes">%1$d FIXES</string>
+    <string name="home_rec_gps_wait">WAITING FOR SIGNAL</string>
+    <string name="home_rec_mark_sick">SICK</string>
+    <string name="home_rec_mark_odd">ODD</string>
+    <string name="home_rec_stop">STOP</string>
+
+    <!-- Onboarding -->
+    <string name="onb_what_title">For passengers</string>
+    <string name="onb_what_body">Dots at the edges move when the car brakes, accelerates or turns. This may help with motion sickness. Sit facing forward and keep the road in view.</string>
+    <string name="onb_what_works">Never use while driving. If you feel worse, stop looking at the screen and turn the cues off.</string>
+    <string name="onb_what_private">Everything is calculated on the phone. Nothing is sent anywhere.</string>
+
+    <string name="onb_perm_title">A few permissions</string>
+    <string name="onb_perm_body">The cues are drawn on top of other apps, so Android asks you first.</string>
+    <string name="onb_perm_overlay">Display over other apps</string>
+    <string name="onb_perm_overlay_why">Required: the cues cannot be shown without it</string>
+    <string name="onb_perm_notif">Notifications</string>
+    <string name="onb_perm_notif_why">A notice with a «Turn off» button while the cues run</string>
+    <string name="onb_perm_activity">Physical activity</string>
+    <string name="onb_perm_activity_why">Optional: lets the cues start by themselves in a car</string>
+    <string name="onb_perm_allow">ALLOW</string>
+
+    <string name="onb_notice_title">One system notice</string>
+    <string name="onb_notice_body">While the cues are on, Android itself shows a notice: «MotionCues is displaying over other apps». The app cannot hide it, but you can.</string>
+    <string name="onb_notice_how">Long-press that notice and choose «Turn off notifications». The cues keep working.</string>
+    <string name="onb_notice_medical">MotionCues is not a medical device. If the symptoms are strong, see a doctor.</string>
+    <string name="onb_notice_done">Done</string>
+</resources>

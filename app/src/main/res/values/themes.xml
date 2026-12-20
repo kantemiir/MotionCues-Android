@@ -1,0 +1,12 @@
+<resources>
+    <color name="mc_black">#FF000000</color>
+    <color name="mc_amber">#FFFFB020</color>
+
+    <style name="Theme.MotionCues" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mc_black</item>
+        <item name="android:colorBackground">@color/mc_black</item>
+        <item name="android:windowSplashScreenBackground">@color/mc_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="android:colorAccent">@color/mc_amber</item>
+    </style>
+</resources>

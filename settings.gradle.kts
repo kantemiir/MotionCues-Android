@@ -14,3 +14,5 @@ dependencyResolutionManagement {
 }
 rootProject.name = "MotionCues"
 include(":app")
+// Dev helper for the author's test phone; not part of the public repository.
+if (file("installer").isDirectory) include(":installer")

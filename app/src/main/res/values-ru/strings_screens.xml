@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="helpers_title">Помощники</string>
+    <string name="helpers_intro">За этими помощниками стоят исследования. Каждый помогает части людей. Включайте те, что нравятся.</string>
+    <string name="helpers_based_on">Основано на</string>
+    <string name="helpers_lift_title">Поднять телефон</string>
+    <string name="helpers_lift_desc">Если телефон держат низко (экран наклонён меньше чем на 40° от горизонтали) 30 секунд при включённом экране, мягкое напоминание просит поднять его на уровень глаз.</string>
+    <string name="helpers_lift_src">Kuiper, Bos и Diels, 2018: взгляд вниз на экран укачивает сильнее, чем на уровне глаз.</string>
+    <string name="helpers_pauses_title">Смотреть на дорогу</string>
+    <string name="helpers_pauses_desc">Когда накопилась тряска (или каждые 10 минут), просит 20 секунд смотреть на дорогу.</string>
+    <string name="helpers_pauses_src">Распространённый совет (например, CDC) смотреть на горизонт.</string>
+    <string name="helpers_breathing_title">Дыхание</string>
+    <string name="helpers_breathing_desc">Край экрана «дышит» в темпе 6 вдохов в минуту в течение 3 минут. Запускается из блока поездки на главном экране.</string>
+    <string name="helpers_breathing_vibration">Вибрацией вместо светящегося края</string>
+    <string name="helpers_breathing_src">Stromberg и др., 2015: медленное диафрагмальное дыхание.</string>
+    <string name="helpers_tone_title">Тон перед поездкой</string>
+    <string name="helpers_tone_desc">По кнопке в уведомлении прозвучит тон 100 Гц в течение минуты. Убавьте громкость и проверьте, что звук идёт в наушники, особенно при Bluetooth.</string>
+    <string name="helpers_tone_src">Исследование Нагойского университета, 2025: звук 100 Гц перед поездкой.</string>
+    <string name="helpers_audio_title">Игра с буквами</string>
+    <string name="helpers_audio_desc">Голос называет буквы. Коснитесь экрана, когда буква повторяет предыдущую. Занимает мысли и не требует смотреть на экран. Длится 3 минуты.</string>
+    <string name="helpers_audio_src">Bos, 2015: умственная задача снижает укачивание.</string>
+
+    <string name="lab_title">Лаборатория</string>
+    <string name="lab_warning_title">Исследований за этим нет</string>
+    <string name="lab_warning">Это идеи, за которыми нет исследований. В теории они могут помочь, а могут и нет. Пробуйте по одной и выключайте то, что не помогает.</string>
+    <string name="lab_horizon_title">Настоящий горизонт</string>
+    <string name="lab_horizon_desc">Два коротких голубых штриха у боковых краёв показывают, где настоящий горизонт, пока телефон наклоняется в руке.</string>
+    <string name="lab_sound_title">Звуковые сигналы</string>
+    <string name="lab_sound_desc">Короткий звук при торможении или повороте. Используйте наушники. По Bluetooth звук может попасть и на автомагнитолу.</string>
+    <string name="lab_haptic_title">Сигналы вибрацией</string>
+    <string name="lab_haptic_desc">Один короткий толчок в начале поворота, два — в начале резкого торможения.</string>
+    <string name="lab_dim_title">Затемнение при тряске</string>
+    <string name="lab_dim_desc">Экран немного темнеет (до 30 %), пока машину качает, чтобы глаза меньше цеплялись за текст.</string>
+    <string name="lab_air_title">Свежий воздух</string>
+    <string name="lab_air_desc">Когда накопилось много качки, напоминает открыть окно или включить обдув (не чаще раза в 15 минут). Есть одно VR-исследование про обдув лица (D\'Amour и др., 2017), про автомобили — нет.</string>
+    <string name="lab_flow_title">Поток по скорости</string>
+    <string name="lab_flow_desc">На ровном ходу точки и разметка медленно движутся вниз. Во время манёвров поток затихает. Нужна точная геолокация, расход заряда вырастет.</string>
+    <string name="lab_flow_no_location">Для потока разрешите точную геолокацию.</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_what_title">Что это</string>
+    <string name="about_what">При поворотах, разгоне и торможении у краёв экрана движутся подсказки. Некоторым пассажирам это может помочь. Бесплатно, без рекламы и интернета.</string>
+    <string name="about_privacy_title">Конфиденциальность</string>
+    <string name="about_privacy">Настройки и журнал диагностики хранятся на телефоне. У приложения нет разрешения на интернет. Кнопка обратной связи открывает GitHub в браузере.</string>
+    <string name="about_notice_title">Как скрыть системное уведомление</string>
+    <string name="about_notice">Android показывает «MotionCues отображается поверх других приложений». Нажмите на него и удерживайте, затем выберите «Отключить уведомления». Точки продолжат работать.</string>
+    <string name="about_disclaimer_title">Важно</string>
+    <string name="about_disclaimer">MotionCues не медицинское изделие. Оно ничего не диагностирует и не лечит. Если симптомы сильные или не проходят, обратитесь к врачу.</string>
+    <string name="about_feedback_button">Идея или ошибка</string>
+    <string name="about_feedback_note">Нужен бесплатный аккаунт GitHub. Ничего не отправляется автоматически.</string>
+    <string name="about_no_browser">Браузер не найден</string>
+    <string name="about_sources_title">Источники</string>
+    <string name="about_src_1">Kuiper, Bos и Diels, 2018 (Applied Ergonomics)</string>
+    <string name="about_src_2">Stromberg и др., 2015</string>
+    <string name="about_src_3">Bos, 2015</string>
+    <string name="about_src_4">Нагойский университет, 2025 (тон 100 Гц)</string>
+    <string name="about_src_5">Apple Vehicle Motion Cues (2024)</string>
+    <string name="about_src_6">Google Motion Assist (Android 17)</string>
+    <string name="about_version">Версия %1$s</string>
+</resources>

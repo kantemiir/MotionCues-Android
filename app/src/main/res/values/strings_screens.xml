@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Helpers -->
+    <string name="helpers_title">Helpers</string>
+    <string name="helpers_intro">These helpers have studies behind them. Each one helps some people. Switch on what you like.</string>
+    <string name="helpers_based_on">Based on</string>
+    <string name="helpers_lift_title">Raise the phone</string>
+    <string name="helpers_lift_desc">If the phone is held low (screen tilted less than 40° from horizontal) for 30 seconds with the screen on, a soft reminder asks you to raise it to eye level.</string>
+    <string name="helpers_lift_src">Kuiper, Bos &amp; Diels 2018: looking down at a screen makes car sickness worse than at eye level.</string>
+    <string name="helpers_pauses_title">Look at the road</string>
+    <string name="helpers_pauses_desc">When shaking builds up (or every 10 minutes), it asks you to look at the road for 20 seconds.</string>
+    <string name="helpers_pauses_src">Common advice (for example from the CDC) to look at the horizon.</string>
+    <string name="helpers_breathing_title">Breathing</string>
+    <string name="helpers_breathing_desc">The screen edge \"breathes\" at 6 breaths a minute for 3 minutes. Start it from the trip block on the home screen.</string>
+    <string name="helpers_breathing_vibration">By vibration instead of the glowing edge</string>
+    <string name="helpers_breathing_src">Stromberg et al. 2015: slow diaphragmatic breathing.</string>
+    <string name="helpers_tone_title">Tone before the ride</string>
+    <string name="helpers_tone_desc">An optional 60-second tone at 100 Hz. Use headphones at low volume. Check the audio output first, especially with Bluetooth.</string>
+    <string name="helpers_tone_src">Nagoya University study 2025: a 100 Hz sound before the ride.</string>
+    <string name="helpers_audio_title">Letter game</string>
+    <string name="helpers_audio_desc">A voice says letters. Tap the screen when a letter repeats the previous one. It keeps the mind busy without looking at the screen. Takes 3 minutes.</string>
+    <string name="helpers_audio_src">Bos 2015: a mental task reduces sickness.</string>
+
+    <!-- Lab -->
+    <string name="lab_title">Lab</string>
+    <string name="lab_warning_title">No studies behind these</string>
+    <string name="lab_warning">These are ideas without studies behind them. They may help in theory, or may not. Try one at a time and switch off what does not help.</string>
+    <string name="lab_horizon_title">True horizon</string>
+    <string name="lab_horizon_desc">Two short light-blue strokes at the side edges show where the real horizon is while the phone tilts in your hand.</string>
+    <string name="lab_sound_title">Sound cues</string>
+    <string name="lab_sound_desc">A short sound on braking or turning. Use headphones. Bluetooth may also route sound to a car stereo.</string>
+    <string name="lab_haptic_title">Haptic cues</string>
+    <string name="lab_haptic_desc">One short tap at the start of a turn, two at the start of hard braking.</string>
+    <string name="lab_dim_title">Dim on shaking</string>
+    <string name="lab_dim_desc">The screen darkens slightly (up to 30 %) while the ride rocks, so the eyes cling less to the text.</string>
+    <string name="lab_air_title">Fresh air</string>
+    <string name="lab_air_desc">When a lot of swaying has built up, it reminds you to open a window or turn on the air (at most every 15 minutes). There is one VR study on airflow to the face (D\'Amour et al. 2017), none in cars.</string>
+    <string name="lab_flow_title">Speed flow</string>
+    <string name="lab_flow_desc">Adds downward drift at cruising speed to Dots and Marking. Fades during manoeuvres. Requires precise location and uses more battery.</string>
+    <string name="lab_flow_no_location">Grant precise location to use speed flow.</string>
+
+    <!-- About -->
+    <string name="about_title">About</string>
+    <string name="about_what_title">What it is</string>
+    <string name="about_what">MotionCues shows movement at the screen edges as the vehicle turns, speeds up or brakes. This may help some passengers. Free, offline and ad-free.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy">Settings and the diagnostic log stay on this phone. The app has no internet permission. Feedback opens GitHub in your browser.</string>
+    <string name="about_notice_title">How to hide the system notice</string>
+    <string name="about_notice">Android shows \"MotionCues is displaying over other apps\". Long-press it and choose Turn off notifications. The cues keep working.</string>
+    <string name="about_disclaimer_title">Please note</string>
+    <string name="about_disclaimer">MotionCues is not a medical device. It does not diagnose or treat anything. If symptoms are strong or do not go away, see a doctor.</string>
+    <string name="about_feedback_button">Idea or bug</string>
+    <string name="about_feedback_note">You need a free GitHub account. Nothing is sent automatically.</string>
+    <string name="about_no_browser">No browser found</string>
+    <string name="about_sources_title">Sources</string>
+    <string name="about_src_1">Kuiper, Bos &amp; Diels 2018 (Applied Ergonomics)</string>
+    <string name="about_src_2">Stromberg et al. 2015</string>
+    <string name="about_src_3">Bos 2015</string>
+    <string name="about_src_4">Nagoya University 2025 (100 Hz tone)</string>
+    <string name="about_src_5">Apple Vehicle Motion Cues (2024)</string>
+    <string name="about_src_6">Google Motion Assist (Android 17)</string>
+    <string name="about_version">Version %1$s</string>
+</resources>

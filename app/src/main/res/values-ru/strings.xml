@@ -1,5 +1,29 @@
 <resources>
-    <string name="app_name">MotionCues</string>
-    <string name="stage0_title">MotionCues</string>
-    <string name="stage0_body">Этап 0: приложение установлено и работает.</string>
+    <string name="tile_label">Подсказки движения</string>
+
+    <!-- Уведомления -->
+    <string name="channel_dots">Подсказки на экране</string>
+    <string name="channel_dots_desc">Показывается, пока подсказки включены</string>
+    <string name="channel_trip">Поездка</string>
+    <string name="channel_trip_desc">«Похоже, вы в машине» и предложение тона 100 Гц</string>
+    <string name="notif_on_title">Подсказки движения включены</string>
+    <string name="notif_on_text">Показывают торможение, разгон и повороты</string>
+    <string name="notif_turn_off">Выключить</string>
+    <string name="notif_open">Открыть</string>
+    <string name="notif_recording">Идёт запись поездки</string>
+    <string name="offer_start_title">Похоже, вы в машине</string>
+    <string name="offer_start_text">Нажмите, чтобы включить подсказки</string>
+    <string name="tone_offer_title">Тон 100 Гц перед поездкой</string>
+    <string name="tone_offer_text">Проверьте наушники и убавьте громкость.</string>
+    <string name="tone_offer_long">Убавьте громкость и проверьте, что звук идёт в наушники. Bluetooth может передать его на магнитолу. Тон длится минуту. Нажмите повторно для остановки.</string>
+    <string name="tone_offer_play">Включить</string>
+    <string name="tone_need_headphones">Проверьте подключение наушников и выход звука.</string>
+
+    <!-- Сообщения поверх экрана -->
+    <string name="msg_lift">Поднимите телефон к уровню глаз</string>
+    <string name="msg_pause">Смотрите на дорогу · %1$d</string>
+    <string name="msg_fresh_air">Откройте окно или включите обдув</string>
+    <string name="sensors_missing">Для подсказок нужны акселерометр и гироскоп или системные датчики движения.</string>
+    <string name="tone_playing">Звучит тон 100 Гц</string>
+    <string name="tone_stop">Остановить тон</string>
 </resources>

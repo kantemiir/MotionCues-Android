@@ -1,0 +1,27 @@
+name: Publish verified Android package
+on:
+  push:
+    tags: ['v1.0.3']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.ref == 'refs/tags/v1.0.3'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the signed release and upload it
+        working-directory: downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          sha256sum --check MotionCues-1.0.3.apk.sha256
+          echo "208ad77fd3dd104ae3122c70a1ba163dc0751f9bee3dc2cd05406f5cd5bf285b  MotionCues-1.0.3.apk" | sha256sum --check -
+          gh release create v1.0.3 --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "MotionCues 1.0.3 · Android 12+" --notes-file ../RELEASE.md \
+            MotionCues-1.0.3.apk MotionCues-1.0.3.apk.sha256

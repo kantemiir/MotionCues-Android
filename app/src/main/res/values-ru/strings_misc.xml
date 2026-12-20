@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="perm_screen_title">Разрешения</string>
+    <string name="perm_intro">Для ручного запуска достаточно разрешить показ поверх других окон. Остальное зависит от выбранных функций.</string>
+    <string name="perm_overlay_title">Поверх других окон</string>
+    <string name="perm_overlay_why">Показывает точки над большинством приложений. Защищённые экраны могут их скрывать.</string>
+    <string name="perm_notif_title">Уведомления</string>
+    <string name="perm_notif_why">Уведомление с кнопкой «Остановить», пока точки работают</string>
+    <string name="perm_battery_title">Батарея без ограничений</string>
+    <string name="perm_battery_why">Попробуйте, если Android выключает точки в поездке. Расход заряда может вырасти.</string>
+    <string name="perm_autostart_title">Автозапуск (HyperOS)</string>
+    <string name="perm_autostart_why">Чтобы плитка и сервис работали после перезагрузки и в фоне</string>
+    <string name="perm_popups_title">Окна в фоне (HyperOS)</string>
+    <string name="perm_popups_why">Чтобы точки появлялись, когда приложение свёрнуто</string>
+    <string name="perm_location_title">Геолокация</string>
+    <string name="perm_location_why">Точная геолокация нужна для потока по скорости в лаборатории. В релизной версии маршрут не сохраняется.</string>
+    <string name="perm_activity_title">Физическая активность</string>
+    <string name="perm_activity_why">Чтобы точки включались сами, когда вы едете в машине, и выключались, когда вышли</string>
+    <string name="perm_status_marked">Отмечено вами</string>
+    <string name="perm_status_granted">Разрешено</string>
+    <string name="perm_status_required">Обязательно для точек</string>
+    <string name="perm_status_manual">По желанию · проверьте вручную</string>
+    <string name="perm_status_needed">Необязательно</string>
+    <string name="perm_open">Открыть</string>
+    <string name="perm_done_manual">Я включил</string>
+    <string name="perm_reset_mark">Сбросить отметку</string>
+    <string name="perm_tile_title">Плитка в шторке</string>
+    <string name="perm_tile_body">Потяните шторку, нажмите карандаш и перетащите плитку «Точки» наверх. Дальше точки включаются одним касанием.</string>
+    <string name="perm_btn_done">Готово</string>
+    <string name="perm_btn_overlay_first">Сначала «Поверх других окон»</string>
+    <string name="perm_footnote">Точки можно включить вручную без GPS и распознавания активности.</string>
+    <string name="task_title">Аудиозадачка</string>
+    <string name="task_no_voice">На телефоне нет голоса синтеза речи для этого языка. Настройки → Специальные возможности → Синтез речи</string>
+    <string name="task_done">Готово</string>
+    <string name="task_close">Закрыть</string>
+    <string name="task_stop">Хватит</string>
+    <string name="task_counts">верно %1$d · пропущено %2$d · лишних %3$d</string>
+    <string name="task_instructions">Слушайте буквы в наушниках. Коснитесь экрана в любом месте, когда буква повторила предыдущую. Смотреть на экран не нужно — смотрите в окно.</string>
+</resources>

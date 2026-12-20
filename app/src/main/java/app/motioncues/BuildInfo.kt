@@ -1,5 +1,5 @@
 package app.motioncues
 
 object BuildInfo {
-    const val VERSION_LABEL = "v0.0.1 · stage 0"
+    val VERSION_LABEL: String = "v" + BuildConfig.VERSION_NAME + if (BuildConfig.DEBUG) " · debug" else ""
 }
